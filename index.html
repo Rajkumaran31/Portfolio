@@ -8,39 +8,72 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../CSS/Project.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    </head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
 
 <body>
 
-    <div class="navbar navbar-expand-md fixed-top" style="background-color:#050816; " id="nav_bar"  >
-        <div class="container-xl">
-            <a href="#home" class="navbar-brand text-white">
-                <i class="bi bi-bullseye"></i>  PORTFOLIO
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-target="#links" data-bs-toggle="collapse">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div id="links" class="collapse navbar-collapse justify-content-center">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a href="#home" class="nav-link text-white ">Home</a></li>
-                    <li class="nav-item"><a href="#about" class="nav-link text-white">About</a></li>
-                    <li class="nav-item"><a href="#skills" class="nav-link text-white">Skills</a></li>
-                    <li class="nav-item"><a href="#projects" class="nav-link text-white">Projects</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link text-white">Contact</a></li>
-                </ul>
-            </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
 
-            <a href="./Resume/Rajkumaran_G_Fresher_2026_.pdf" download="Rajkumaran_Resume.pdf" class="btn btn-info rounded">
-                Download CV
-            </a>
+    <div class="container">
+
+        <a class="navbar-brand fw-bold fs-3 text-info" href="#home">
+            <i class="bi bi-code-slash"></i>
+            Rajkumaran
+        </a>
+
+        <button class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#links">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="links">
+
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
 
         </div>
+
+        <a href="../Resume/Rajkumaran_G_Fresher_2026_.pdf"
+           class="btn btn-info px-4 fw-semibold"
+           download>
+
+            <i class="bi bi-download"></i>
+            Resume
+
+        </a>
+
     </div>
 
+</nav>
     <section id="home" class="hero py-5 bg-black" style="
     margin: 0;
     min-height: 100vh;
@@ -93,7 +126,7 @@
 
                 <!-- Right Side -->
                 <div class="col-lg-6 text-center">
-                    <img src="../images/Rajkumaran.png" alt="Rajkumaran" class="img-fluid" width="350">
+                    <img src="./images/Rajkumaran.png" alt="Rajkumaran" class="img-fluid" width="350">
                 </div>
 
             </div>
@@ -447,7 +480,7 @@
                 </div>
 
                 <!-- Skills -->
-                <div class="col-lg-3 col-md-4 mb-4">
+                <div class="col-lg-2 col-md-4 mb-4">
 
                     <h5>Skills</h5>
 
@@ -465,23 +498,26 @@
                 </div>
 
                 <!-- Contact -->
-                <div class="col-lg-3 col-md-4 mb-4">
+                <div class="col-lg-4 col-md-4 mb-4">
 
                     <h5>Contact</h5>
 
-                    <p class="text-secondary mb-1">
-                         rajkumaranganesh2005@gmail.com
+                    <p class="text-secondary mb-2">
+                        <i class="bi bi-envelope-fill me-2 text-primary"></i>
+                       rajkumaranganesh2005@gmail.com
                     </p>
 
-                    <p class="text-secondary mb-1">
-                         +91 7094149720
+                    <p class="text-secondary mb-2">
+                        <i class="bi bi-telephone-fill me-2 text-success"></i>
+                        +91 7094149720
                     </p>
 
                     <p class="text-secondary">
-                         Salem, Tamil Nadu
+                        <i class="bi bi-geo-alt-fill me-2 text-danger"></i>
+                        Salem, Tamil Nadu
                     </p>
 
-                    <div class="d-flex gap-3 fs-4">
+                    <div class="d-flex gap-3 fs-4 mt-3">
 
                         <a href="https://github.com/Rajkumaran31/Text-to-speech" class="text-light">
                             <i class="bi bi-github"></i>
@@ -491,11 +527,10 @@
                             <i class="bi bi-linkedin"></i>
                         </a>
 
-                        <a href="https://www.instagram.com/kumaran._.xz" class="text-light" >
+                        <a href="https://www.instagram.com/kumaran._.xz" class="text-light">
                             <i class="bi bi-instagram"></i>
-
                         </a>
-                        
+
                     </div>
 
                 </div>
